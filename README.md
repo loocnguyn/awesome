@@ -2,6 +2,8 @@
 
 Six lists and libraries for making games and software, in one place. Each folder is its own repository, so you can also use only the one you need.
 
+**Website: https://loocnguyn.github.io/awesome/**
+
 ## Games
 
 | Folder | What is inside | Repository | Site |
@@ -13,10 +15,10 @@ Six lists and libraries for making games and software, in one place. Each folder
 
 ## Software
 
-| Folder | What is inside | Repository |
-| --- | --- | --- |
-| `software` | Reference architectures, security scanners, performance tools and checklists | [awesome-architecture-security-performance](https://github.com/loocnguyn/awesome-architecture-security-performance) |
-| `database-schemas` | Ten tested PostgreSQL designs with sample data and queries | [awesome-database-schemas](https://github.com/loocnguyn/awesome-database-schemas) |
+| Folder | What is inside | Repository | Site |
+| --- | --- | --- | --- |
+| `software` | Reference architectures, security scanners, performance tools and checklists | [awesome-architecture-security-performance](https://github.com/loocnguyn/awesome-architecture-security-performance) | [Open](https://loocnguyn.github.io/awesome-architecture-security-performance/) |
+| `database-schemas` | Ten tested PostgreSQL designs with sample data and queries | [awesome-database-schemas](https://github.com/loocnguyn/awesome-database-schemas) | [Open](https://loocnguyn.github.io/awesome-database-schemas/) |
 
 ## Get everything
 

@@ -1,0 +1,42 @@
+:root {
+  --bg: #131312; --panel: #1b1b19; --line: #31302d; --text: #ecebe6; --muted: #aaa79e; --accent: #e3c58b;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, "Segoe UI", Roboto, sans-serif; }
+.wrap { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+a { color: var(--accent); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+h1, h2, h3 { font-weight: 700; line-height: 1.2; letter-spacing: -0.015em; }
+h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0; }
+h2 { font-size: 1.4rem; margin: 0 0 18px; }
+section { margin: 36px 0 64px; }
+
+.top { border-bottom: 1px solid var(--line); margin-bottom: 44px; }
+.top .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 24px; padding-block: 12px; }
+.brand { color: var(--text); font-weight: 700; text-decoration: none; }
+.top nav { display: flex; gap: 20px; }
+.top nav a { color: var(--muted); text-decoration: none; }
+.top nav a:hover { color: var(--accent); }
+
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 28px; }
+.card { color: var(--text); text-decoration: none; }
+.card img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
+.card:hover img { border-color: var(--accent); }
+.card h3 { font-size: 1.2rem; margin: 14px 0 4px; }
+.card:hover h3 { color: var(--accent); }
+.card p { margin: 0; color: var(--muted); }
+
+.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+.query { background: var(--panel); border-radius: 10px; padding: 16px; }
+pre { margin: 0 0 14px; white-space: pre-wrap; overflow-wrap: anywhere; font: 0.9rem/1.55 ui-monospace, "Cascadia Mono", Consolas, monospace; }
+code { font: inherit; }
+.copy { font: 600 0.9rem system-ui, sans-serif; color: var(--text); background: #33322e; border: 0; border-radius: 6px; padding: 8px 14px; cursor: pointer; }
+.copy:hover { background: #45433d; }
+footer { border-top: 1px solid var(--line); padding-block: 22px; color: var(--muted); font-size: 0.93rem; }
+
+@media (max-width: 700px) {
+  .grid, .two { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
