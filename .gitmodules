@@ -1,0 +1,24 @@
+[submodule "game-assets"]
+	path = game-assets
+	url = https://github.com/loocnguyn/awesome-free-game-assets.git
+	branch = main
+[submodule "roblox-assets"]
+	path = roblox-assets
+	url = https://github.com/loocnguyn/awesome-free-roblox-assets.git
+	branch = main
+[submodule "game-sounds"]
+	path = game-sounds
+	url = https://github.com/loocnguyn/awesome-free-game-sounds.git
+	branch = main
+[submodule "game-architecture"]
+	path = game-architecture
+	url = https://github.com/loocnguyn/awesome-game-architecture.git
+	branch = main
+[submodule "software"]
+	path = software
+	url = https://github.com/loocnguyn/awesome-architecture-security-performance.git
+	branch = main
+[submodule "database-schemas"]
+	path = database-schemas
+	url = https://github.com/loocnguyn/awesome-database-schemas.git
+	branch = main
