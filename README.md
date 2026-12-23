@@ -1,6 +1,6 @@
 # Awesome
 
-Six lists and libraries for making games and software, in one place. Each folder is its own repository, so you can also use only the one you need.
+Seven lists and libraries for making games and software, in one place. Each folder is its own repository, so you can also use only the one you need.
 
 **Website: https://loocnguyn.github.io/awesome/**
 
@@ -19,6 +19,7 @@ Six lists and libraries for making games and software, in one place. Each folder
 | --- | --- | --- | --- |
 | `software` | Reference architectures, security scanners, performance tools and checklists | [awesome-architecture-security-performance](https://github.com/loocnguyn/awesome-architecture-security-performance) | [Open](https://loocnguyn.github.io/awesome-architecture-security-performance/) |
 | `database-schemas` | Ten tested PostgreSQL designs with sample data and queries | [awesome-database-schemas](https://github.com/loocnguyn/awesome-database-schemas) | [Open](https://loocnguyn.github.io/awesome-database-schemas/) |
+| `mobile` | 102 checked repositories for learning and building Flutter, Android and React Native apps | [awesome-mobile-programming](https://github.com/loocnguyn/awesome-mobile-programming) | [Open](https://github.com/loocnguyn/awesome-mobile-programming#readme) |
 
 ## Get everything
 
@@ -26,7 +27,7 @@ Six lists and libraries for making games and software, in one place. Each folder
 git clone --recurse-submodules --remote-submodules https://github.com/loocnguyn/awesome.git
 ```
 
-Get the newest version of all six later:
+Get the newest version of all seven later:
 
 ```
 git submodule update --init --remote
@@ -34,7 +35,7 @@ git submodule update --init --remote
 
 ## Use it with an AI agent
 
-Give your agent [skills/awesome/SKILL.md](skills/awesome/SKILL.md). It tells the agent which of the six to open for a task.
+Give your agent [skills/awesome/SKILL.md](skills/awesome/SKILL.md). It tells the agent which of the seven to open for a task.
 
 ## License
 

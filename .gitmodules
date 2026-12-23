@@ -22,3 +22,7 @@
 	path = database-schemas
 	url = https://github.com/loocnguyn/awesome-database-schemas.git
 	branch = main
+[submodule "mobile"]
+	path = mobile
+	url = https://github.com/loocnguyn/awesome-mobile-programming.git
+	branch = main
